@@ -1,0 +1,91 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+/* custom property */
+:root {
+	--accent-color: #800000;  /* could also be coded #800 */
+}
+
+/* default styles */
+body {
+	font-family: Arial, Helvetica, sans-serif;
+    font-size: 100%;
+	width: 80%;
+	margin: auto;
+	border: 2px solid var(--accent-color);
+}
+a:hover, a:focus{
+	font-style: italic;
+	color: var(--accent-color);
+}
+h1 {
+	font-size: 150%;
+}
+h2 {
+	font-size: 130%;
+	color: var(--accent-color);
+}
+h3 {
+	font-size: 105%;
+}
+h1, h2, h3, p, ul{
+	padding-top: .5em;
+	padding-bottom: .5em;
+}
+ul{
+	margin-left: 2em;
+}
+
+/* the styles for the header */
+header {
+	border-bottom: 2px solid var(--accent-color);
+	background: linear-gradient(30deg, #f6bb73 0%, white 30%, white 65%, #f6bb73 100% );
+	& h2 {
+		font-size: 175%;
+		padding-bottom: 0;
+	}
+	& h3 {
+		font-size: 130%;
+		font-style: italic;
+		padding-bottom: 1em;
+	}
+	& img {
+		float: left;
+		margin: .75em 1em;
+	}
+}
+
+/* the styles for the main content */
+main {
+	padding: 0em 1em 1em 1em;
+	clear: left;
+	h1 {
+		border-top:2px solid var(--accent-color);
+		border-bottom: 2px solid var(--accent-color);
+	}
+	img{
+		border: 4px var(--accent-color);
+		border-style: double;
+		border-radius: 20px;
+	}
+}
+
+/* the styles for the footer */
+footer {
+	background-color: var(--accent-color);
+	& p {
+		text-align: center;
+		color: white;
+		padding: 1em 1em;
+	}
+}
+blockquote {
+	font-style: italic;
+	padding-left: 1em;
+}
+/* CSS class */
+.large {
+	font-size: 125%;
+}
